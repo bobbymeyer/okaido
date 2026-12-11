@@ -81,3 +81,10 @@ O3a: data/road-spacing.csv (53 stage lengths, ja.wikipedia 東海道五十三次
 Verifier (fresh context): all 53 rows match the page; rows plus Sanjo are 23 ken short of the page's printed 126ri6cho1ken (source discrepancy, not a misread). Fixed my own weak tests and preset error handling.
 Open: MOUNTAIN_SHARE=0.25 is an unsourced placeholder (no note gives stretch-type shares); spacing is independent of stretch type. Revisit when a source exists.
 O3a passes. Next: O3b (needs O2b, O3a; Maisaka quota gap still open).
+
+== 2026-12-11 worker: O3b ==
+init.sh fast: pass. Usage week=10% cap=54%, under cap. No answered Okaido rows.
+O3b: okaido/town.py (generate_town(seed, tier=None): counts by tier from town-tiers.csv, houses from quota rows via quotas.house_ranges; two masugata ends; two continuous sides of plots; adjacency rules), tests/test_town.py (determinism incl. across processes, 100 seeds x 3 tiers inside ranges, frontage continuity, adjacency). pytest 40 passed.
+Verifier (fresh context): no breakage over 15000 generations; fixed docstring placeholder list, test constant, hardcoded range spot checks, shared row filter.
+Open placeholders (unsourced, flagged in town.py docstring): tier mix, waki-honjin frontage 6-8 ken, toiyaba range 1-2, small waki-honjin 0-1, all adjacency rules, placement bands, plots main street only (large towns come out very long: 1234+ houses). Population and houses drawn independently.
+O3b passes. Next: O3c (plots, then copy to vault and checkpoint row).

@@ -85,7 +85,7 @@
       "O3a"
     ],
     "scope": "v1",
-    "passes": false
+    "passes": true
   },
   {
     "id": "O3c",
