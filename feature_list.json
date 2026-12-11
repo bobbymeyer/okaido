@@ -18,8 +18,7 @@
       "O0"
     ],
     "scope": "v1",
-    "passes": false,
-    "waits_on": "Bobby's pick in the Ask Queue"
+    "passes": true
   },
   {
     "id": "O1b",
@@ -30,8 +29,7 @@
       "O0"
     ],
     "scope": "v1",
-    "passes": false,
-    "waits_on": "Bobby's pick in the Ask Queue"
+    "passes": true
   },
   {
     "id": "O1c",
@@ -42,8 +40,7 @@
       "O0"
     ],
     "scope": "v1",
-    "passes": false,
-    "waits_on": "Bobby's pick in the Ask Queue"
+    "passes": true
   },
   {
     "id": "O2a",
@@ -76,7 +73,7 @@
       "O2a"
     ],
     "scope": "v1",
-    "passes": false
+    "passes": true
   },
   {
     "id": "O3b",

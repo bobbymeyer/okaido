@@ -73,3 +73,11 @@ I lowered one threshold in my own new test (small hatago n >= 3 to >= 2) after t
 Result of the four checks: Futagawa inside small; Oiso fits large (honjin 3 at the top); Tsumago inside except population 418 < 750 (mountain stations need a lower floor); Maisaka NOT checked (no survey counts found; page and note have only the 75 tsubo waki-honjin area). Maisaka gap left open for a later pass.
 Source caveat: per-station figures are second-hand from Wikipedia JA (Taigaicho not digitized). Wikipedia JA throttles bursts: fetch with a delay.
 O2b passes. Next: O3a (depends on O2a; spacing range needs the Wikipedia JA 里程 lead above), then O3b.
+
+== 2026-12-11 worker: Ask Queue answers, then O3a ==
+init.sh fast: pass. Usage week=10% cap=54%, under cap.
+Answered rows (Bobby, by voice, "those all sound basically correct"): O1a B, O1b C, O1c B. Wrote each pick into the vault spec under "Working design: sections 1 to 4" (Decided untouched), moved the three rows to Done, set O1a, O1b, O1c passes.
+O3a: data/road-spacing.csv (53 stage lengths, ja.wikipedia 東海道五十三次 里程 after 宿村大概帳; Oiso 27 chou matches the note), okaido/road.py (generate_road(seed, count or preset short/standard/full); spacing drawn from the 51 real land stages, range 16 to 152 chou; same seed same road, also across processes), tests/test_road.py. pytest 26 passed.
+Verifier (fresh context): all 53 rows match the page; rows plus Sanjo are 23 ken short of the page's printed 126ri6cho1ken (source discrepancy, not a misread). Fixed my own weak tests and preset error handling.
+Open: MOUNTAIN_SHARE=0.25 is an unsourced placeholder (no note gives stretch-type shares); spacing is independent of stretch type. Revisit when a source exists.
+O3a passes. Next: O3b (needs O2b, O3a; Maisaka quota gap still open).
