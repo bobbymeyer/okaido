@@ -51,3 +51,9 @@ init.sh fast: pass. Usage week=10% cap=54%, under cap. No answered Okaido rows (
 O1b: wrote design/run-structure.md (A short fixed, B full 53 with saves, C seeded presets [recommended]). Added Ask Queue row "Okaido run structure: pick A, B or C".
 O1b stays passes=false until Bobby answers and the pick is written into spec sections 1 to 4.
 Next worker: O1c (then O2a); both unblocked.
+
+== 2026-12-11 worker: O1c ==
+init.sh fast: pass. Usage week=10% cap=54%, under cap. No answered Okaido rows (O1a, O1b still open).
+O1c: wrote design/combat.md (A duel-first lethal, B River City Ransom depth [recommended], C posture and reading). Added Ask Queue row "Okaido combat basics: pick A, B or C".
+O1c stays passes=false until Bobby answers and the pick is written into the spec.
+Next worker: O2a (unblocked; baseline 1843 default).
