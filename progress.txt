@@ -1,0 +1,40 @@
+Okaido runner progress. Newest at the bottom. Append only.
+
+Working directory: /Users/bobby/dev/okaido (local git, branch main, no remote; no GitHub repo until Bobby asks).
+
+== 2026-12-11 O0 initializer ==
+Vault paths:
+- Roadmap: /Users/bobby/Library/Mobile Documents/iCloud~md~obsidian/Documents/Library/Projects/Okaido/Roadmap.md
+- Project CLAUDE.md: /Users/bobby/Library/Mobile Documents/iCloud~md~obsidian/Documents/Library/Projects/Okaido/CLAUDE.md
+- Spec: /Users/bobby/Library/Mobile Documents/iCloud~md~obsidian/Documents/Library/Projects/Okaido/Okaido - Spec.md
+- Generation: /Users/bobby/Library/Mobile Documents/iCloud~md~obsidian/Documents/Library/Projects/Okaido/Okaido - Generation.md
+- Research: /Users/bobby/Library/Mobile Documents/iCloud~md~obsidian/Documents/Library/Resources/Ideas/Infinite Tokaido.md
+- Agent Runner Kit: /Users/bobby/Library/Mobile Documents/iCloud~md~obsidian/Documents/Library/Workflow/Agent Runner Kit.md
+- Ask Queue: /Users/bobby/Library/Mobile Documents/iCloud~md~obsidian/Documents/Library/Workflow/Ask Queue.md
+- Log: /Users/bobby/Library/Mobile Documents/iCloud~md~obsidian/Documents/Library/Projects/Okaido/Log.md
+
+Made: CLAUDE.md (vault copy plus paths), ROADMAP.md (frozen copy of the vault roadmap), feature_list.json
+(11 items from the "Agent-driven phases" table; O4 and O5 are stretch), progress.txt, init.sh, run.sh,
+standing-prompt.md (verbatim from the vault Bootstrap Prompt note), runner/{config,ask,notify,usage}.sh
+(adapted from ~/dev/nodesign/runner and ~/dev/locals-only/run.sh), a uv Python project "okaido"
+(flat layout: okaido/ package, tests/, pytest in the dev group), design/, data/, checkpoints/.
+Run state (run.log, logs/, .state/, WAITING, AGENT_STOP, QUEUE-LOCAL.md) is in .gitignore.
+
+Defaults picked:
+- Package at okaido/ (not src/okaido) because the roadmap names okaido/road.py and okaido/town.py.
+- Python >= 3.14 (uv default on this Mac; system has 3.15).
+- Runner model: sonnet (mid tier), override with OKAIDO_MODEL.
+- Baseline year for O2a: 1843 (roadmap default), until Bobby says otherwise.
+
+Usage reading: rate_limit_event (seven_day) in each session's stream-json output, stored in .state/usage.json.
+Cap from the shared file ~/dev/.agent-runner/usage-cap (read, never written): S=9%, cap=54%.
+Probe on 2026-12-11: `runner/usage.sh probe && runner/usage.sh show` -> week=10% cap=54% resets=Fri 2026-12-11 19:00.
+After that reset the shared file is for an earlier week; usage.sh then computes a local cap from the first
+reading of the new week (.state/week_baseline.json, S + (100 - S) / 2) and notes it here.
+
+ntfy: shared topic from ~/dev/locals-only/.state/ntfy_topic (not printed); test push naming Okaido sent by
+init.sh --full (HTTP 200).
+
+O0 check: `./init.sh --full` -> missing=0 gate=pass (Ask Queue writable, uv sync, pytest 1 passed,
+vault notes readable, cap file ok, ntfy push ok). O0 passes.
+Next: O1a, O1b, O1c and O2a are all unblocked (depend only on O0).

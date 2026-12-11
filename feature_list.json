@@ -1,0 +1,131 @@
+[
+  {
+    "id": "O0",
+    "phase": "Repo",
+    "description": "`~/dev/okaido`, local git, Python with uv, `feature_list.json`, `init.sh`, `run.sh`, `standing-prompt.md`",
+    "check": "`init.sh --full` passes",
+    "depends_on": [],
+    "scope": "v1",
+    "passes": true,
+    "waits_on": "Bobby's yes to make `~/dev/okaido` and start the runner"
+  },
+  {
+    "id": "O1a",
+    "phase": "Core loop options",
+    "description": "`design/core-loop.md`: 2 or 3 options for town and road, with a recommendation",
+    "check": "One Ask Queue row asking Bobby to pick; passes when answered and the pick is written into the spec's sections 1 to 4",
+    "depends_on": [
+      "O0"
+    ],
+    "scope": "v1",
+    "passes": false,
+    "waits_on": "Bobby's pick in the Ask Queue"
+  },
+  {
+    "id": "O1b",
+    "phase": "Run structure options",
+    "description": "`design/run-structure.md`: stations per run, session length, the goal at the far city, what a run keeps",
+    "check": "Same as O1a: one Ask Queue row asking Bobby to pick; passes when answered and the pick is written into the spec's sections 1 to 4",
+    "depends_on": [
+      "O0"
+    ],
+    "scope": "v1",
+    "passes": false,
+    "waits_on": "Bobby's pick in the Ask Queue"
+  },
+  {
+    "id": "O1c",
+    "phase": "Combat basics options",
+    "description": "`design/combat.md`: draw meter outcomes, sheathing, lethality, sword progression",
+    "check": "Same as O1a: one Ask Queue row asking Bobby to pick; passes when answered and the pick is written into the spec's sections 1 to 4",
+    "depends_on": [
+      "O0"
+    ],
+    "scope": "v1",
+    "passes": false,
+    "waits_on": "Bobby's pick in the Ask Queue"
+  },
+  {
+    "id": "O2a",
+    "phase": "Station rules table",
+    "description": "`data/stations.csv` for a baseline year, with sources per row",
+    "check": "Every row cites a source in [[Infinite Tokaido]] or [[Okaido - Generation]]; schema test passes",
+    "depends_on": [
+      "O0"
+    ],
+    "scope": "v1",
+    "passes": false,
+    "waits_on": "Baseline year: 1843 by default (Tenpō survey data); Bobby can change it in the Ask Queue"
+  },
+  {
+    "id": "O2b",
+    "phase": "Town quota table",
+    "description": "`data/town-quotas.csv`",
+    "check": "Checked against Futagawa, Ōiso, Tsumago and Maisaka; the four comparisons written to `design/quota-check.md`",
+    "depends_on": [
+      "O2a"
+    ],
+    "scope": "v1",
+    "passes": false
+  },
+  {
+    "id": "O3a",
+    "phase": "Seeded road",
+    "description": "`okaido/road.py` making station spacing and stretch types from a seed",
+    "check": "Same seed gives the same road (test); spacing inside the table's range",
+    "depends_on": [
+      "O2a"
+    ],
+    "scope": "v1",
+    "passes": false
+  },
+  {
+    "id": "O3b",
+    "phase": "Seeded town",
+    "description": "`okaido/town.py`: facilities by size, crank-shaped ends, continuous frontage, adjacency rules",
+    "check": "Generated towns for 100 seeds fall inside the reference range (test)",
+    "depends_on": [
+      "O2b",
+      "O3a"
+    ],
+    "scope": "v1",
+    "passes": false
+  },
+  {
+    "id": "O3c",
+    "phase": "Plots",
+    "description": "SVG plots of 5 seeded towns and one road, in `checkpoints/` and copied into the vault folder Projects/Okaido",
+    "check": "Files exist; checkpoint row in the Ask Queue",
+    "depends_on": [
+      "O3b"
+    ],
+    "scope": "v1",
+    "passes": false
+  },
+  {
+    "id": "O4",
+    "phase": "Asset kit",
+    "description": "Oblique asset library on a kiwari grid",
+    "check": "Waits on Printjack's M4 contact sheet and Bobby's read of it",
+    "depends_on": [
+      "O3c"
+    ],
+    "scope": "stretch",
+    "passes": false,
+    "waits_on": "Printjack P5; Bobby"
+  },
+  {
+    "id": "O5",
+    "phase": "Vertical slice",
+    "description": "Engine, one stretch, one town",
+    "check": "Waits on Bobby picking an engine",
+    "depends_on": [
+      "O1a",
+      "O1b",
+      "O1c"
+    ],
+    "scope": "stretch",
+    "passes": false,
+    "waits_on": "Bobby picking an engine"
+  }
+]

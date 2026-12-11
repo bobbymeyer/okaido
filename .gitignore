@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+# Run state: kept out of git status.
+/run.log
+/logs/
+/.state/
+/WAITING
+/AGENT_STOP
+/QUEUE-LOCAL.md
