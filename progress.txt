@@ -39,3 +39,9 @@ O0 check: `./init.sh --full` -> missing=0 gate=pass (Ask Queue writable, uv sync
 vault notes readable, cap file ok, ntfy push ok). O0 passes.
 Next: O1a, O1b, O1c and O2a are all unblocked (depend only on O0).
 2026-12-11 13:02 first commit 26f585d (O0 passes). run.sh not started; Bobby starts it in tmux.
+
+== 2026-12-11 worker: O1a ==
+init.sh fast: pass. Usage week=10% cap=54%, under cap. No answered Okaido rows in the Ask Queue.
+O1a: wrote design/core-loop.md (A hub menu, B town as street level [recommended], C B plus turf and gates). Added Ask Queue row "Okaido core loop: pick A, B or C".
+O1a stays passes=false until Bobby answers and the pick is written into spec sections 1 to 4.
+No separate verifier run (design doc, no code). Next worker: O1b (then O1c, O2a); all unblocked.
