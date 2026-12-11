@@ -61,6 +61,13 @@ usage_gate() {
   return 0
 }
 
+rate_limited() {  # $1 = session jsonl; true only on a structured limit signal, never on text a session read
+  jq -nRe '[inputs | fromjson? | select(type=="object") | select(
+      (.type=="rate_limit_event" and .rate_limit_info.status=="rejected")
+      or ((.api_error_status // "" | tostring) | test("429|rate_limit"))
+      or (.type=="result" and .is_error==true and ((.result // "" | tostring) | test("limit|429"; "i"))))] | length > 0' "$1" >/dev/null 2>&1
+}
+
 # Seconds until a rate-limit reset found in a session log, or 1800.
 reset_wait() {
   local r now
@@ -113,7 +120,7 @@ while :; do
   log "session $n end rc=$rc id=$sid cost_estimate_usd=$cost $(runner/usage.sh show 2>/dev/null) log=$slog"
 
   # Rate limit or usage error: not a no-progress failure.
-  if grep -qiE '"api_error_status":(429|"rate_limit)|rate_limit_error|usage limit|"status":"rejected"' "$slog"; then
+  if rate_limited "$slog"; then
     w=$(reset_wait "$slog")
     if [ "$w" -gt 21600 ] && grep -q '"rateLimitType":"seven_day"' "$slog"; then
       runner/ask.sh add "Okaido weekly limit" "Restart run.sh in tmux once the weekly limit resets" "The weekly plan limit was hit more than 6 hours before its reset. State is in progress.txt" >/dev/null
