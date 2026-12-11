@@ -96,7 +96,7 @@
       "O3b"
     ],
     "scope": "v1",
-    "passes": false
+    "passes": true
   },
   {
     "id": "O4",

@@ -88,3 +88,10 @@ O3b: okaido/town.py (generate_town(seed, tier=None): counts by tier from town-ti
 Verifier (fresh context): no breakage over 15000 generations; fixed docstring placeholder list, test constant, hardcoded range spot checks, shared row filter.
 Open placeholders (unsourced, flagged in town.py docstring): tier mix, waki-honjin frontage 6-8 ken, toiyaba range 1-2, small waki-honjin 0-1, all adjacency rules, placement bands, plots main street only (large towns come out very long: 1234+ houses). Population and houses drawn independently.
 O3b passes. Next: O3c (plots, then copy to vault and checkpoint row).
+
+== 2026-12-11 worker: O3c ==
+init.sh fast: pass. Usage week=11% cap=54%, under cap. No answered Okaido rows.
+O3c: okaido/plot.py (plot_town, plot_road, write_checkpoints; pure functions, same data same file), tests/test_plot.py. `uv run python -m okaido.plot` writes checkpoints/: town-1-kawasaki-small, town-2-hodogaya-small, town-3-fujisawa-medium, town-4-hara-medium, town-5-shinagawa-large, road-okaido (20 stations). pytest 46 passed. Rendered two with rsvg-convert and looked: plots, honjin/waki-honjin, cranks, legend read correctly.
+Copied the six SVGs to vault Projects/Okaido/checkpoints/. Ask Queue row "Okaido checkpoint: look at the O3c plots" added.
+No separate fresh-context verifier this time (rendering only, checked by eye). Seeds are place names for readability, not real station data.
+O3c passes. Remaining: O4 (waits on Printjack P5 and Bobby) and O5 (waits on Bobby picking an engine); both stretch. v1 items are all done; next worker writes WAITING unless the checkpoint answer asks for changes.
