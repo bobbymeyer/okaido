@@ -45,3 +45,9 @@ init.sh fast: pass. Usage week=10% cap=54%, under cap. No answered Okaido rows i
 O1a: wrote design/core-loop.md (A hub menu, B town as street level [recommended], C B plus turf and gates). Added Ask Queue row "Okaido core loop: pick A, B or C".
 O1a stays passes=false until Bobby answers and the pick is written into spec sections 1 to 4.
 No separate verifier run (design doc, no code). Next worker: O1b (then O1c, O2a); all unblocked.
+
+== 2026-12-11 worker: O1b ==
+init.sh fast: pass. Usage week=10% cap=54%, under cap. No answered Okaido rows (O1a still open).
+O1b: wrote design/run-structure.md (A short fixed, B full 53 with saves, C seeded presets [recommended]). Added Ask Queue row "Okaido run structure: pick A, B or C".
+O1b stays passes=false until Bobby answers and the pick is written into spec sections 1 to 4.
+Next worker: O1c (then O2a); both unblocked.
