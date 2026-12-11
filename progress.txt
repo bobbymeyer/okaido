@@ -57,3 +57,10 @@ init.sh fast: pass. Usage week=10% cap=54%, under cap. No answered Okaido rows (
 O1c: wrote design/combat.md (A duel-first lethal, B River City Ransom depth [recommended], C posture and reading). Added Ask Queue row "Okaido combat basics: pick A, B or C".
 O1c stays passes=false until Bobby answers and the pick is written into the spec.
 Next worker: O2a (unblocked; baseline 1843 default).
+
+== 2026-12-11 worker: O2a ==
+init.sh fast: pass. Usage week=10% cap=54%, under cap. No answered Okaido rows (O1a to O1c still open).
+O2a: data/stations.csv, 18 rows, one fact per row, each citing Infinite Tokaido or Okaido - Generation; tests/test_stations_table.py (schema, sources, 1843 Futagawa rows). Baseline 1843 kept; 1820 Futagawa rows kept as the alternate. Fresh-context verifier checked every figure against the notes; descriptive-note fixes applied.
+Thin on purpose: the notes hold only Futagawa, Oiso, Tsumago, Maisaka, machiya and duty-unit figures. No size tiers or ranges were invented. O2b must widen it.
+Lead for O2b/O3a (not yet in Infinite Tokaido, so not in stations.csv): ja.wikipedia.org/wiki/東海道五十三次 lists 里程 for all 53 stations (cites 宿村大概帳); it matches the note's Oiso 27 chou. Per-station 1843 honjin/hatago/houses counts were not on that page or on 品川宿; per-station articles unchecked.
+O2a passes. Next: O2b and O3a (both depend on O2a); O3a's spacing range needs the lead above.

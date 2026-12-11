@@ -1,0 +1,19 @@
+id,row_type,place,road,year,metric,min,max,unit,source,note
+futagawa-1820-pop,station,Futagawa,Tokaido,1820,population,1289,,people,Infinite Tokaido#Reference stations,One of two candidate baseline years (note says pick one)
+futagawa-1820-honjin,station,Futagawa,Tokaido,1820,honjin,1,,count,Infinite Tokaido#Reference stations,
+futagawa-1820-wakihonjin,station,Futagawa,Tokaido,1820,waki_honjin,1,,count,Infinite Tokaido#Reference stations,
+futagawa-1820-hatago,station,Futagawa,Tokaido,1820,hatago,38,,count,Infinite Tokaido#Reference stations,Used as the typical small station in Okaido - Generation#Reference stations
+futagawa-1843-pop,station,Futagawa,Tokaido,1843,population,1468,,people,Infinite Tokaido#Reference stations,Taigaicho survey; includes Oiwa village
+futagawa-1843-houses,station,Futagawa,Tokaido,1843,houses,328,,houses,Infinite Tokaido#Reference stations,Taigaicho survey; includes Oiwa village
+oiso-honjin,station,Oiso,Tokaido,,honjin,3,,count,Infinite Tokaido#Reference stations,Outlier; sets the top of the range; year not given in the note
+oiso-hatago,station,Oiso,Tokaido,,hatago,66,85,count,Infinite Tokaido#Reference stations,Outlier; range as given in the note
+oiso-toiyaba,station,Oiso,Tokaido,,toiyaba,2,,count,Infinite Tokaido#Reference stations,
+oiso-spacing,station,Oiso,Tokaido,,distance_to_previous,27,,chou,Infinite Tokaido#Reference stations,Distance to Hiratsuka; the only spacing figure in the note
+tsumago-honjin-frontage,building,Tsumago honjin,Nakasendo,,frontage,11.5,12,ken,Infinite Tokaido#Reference stations,11.5 ken; later about 12
+tsumago-gate-width,building,Tsumago gate,Nakasendo,,frontage,3,,ken,Infinite Tokaido#Reference stations,Gate 3 x 4.5 ken; order read as width x depth
+tsumago-gate-depth,building,Tsumago gate,Nakasendo,,depth,4.5,,ken,Infinite Tokaido#Reference stations,Gate 3 x 4.5 ken; order read as width x depth
+tsumago-porter-office-width,building,Tsumago porter office,Nakasendo,,frontage,9,,shaku,Infinite Tokaido#Reference stations,Porter office 9 shaku x 4 ken; order read as width x depth
+tsumago-porter-office-depth,building,Tsumago porter office,Nakasendo,,depth,4,,ken,Infinite Tokaido#Reference stations,Porter office 9 shaku x 4 ken; order read as width x depth
+maisaka-wakihonjin-area,building,Maisaka waki-honjin,Tokaido,,area,75,,tsubo,Infinite Tokaido#Reference stations,Total area
+machiya-frontage,plot,Kyoto machiya,none,,frontage,3,3.5,ken,Okaido - Generation#Layers,Kyoto standard; building kit reference (Okaido - Generation layers table)
+duty-unit-frontage,plot,Small-unit duty system,none,,frontage,20,,tsubo,Infinite Tokaido#Tōkaidō rule layers,20 tsubo of frontage as one duty unit; as written in the note

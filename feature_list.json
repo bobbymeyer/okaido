@@ -54,8 +54,7 @@
       "O0"
     ],
     "scope": "v1",
-    "passes": false,
-    "waits_on": "Baseline year: 1843 by default (Tenpō survey data); Bobby can change it in the Ask Queue"
+    "passes": true
   },
   {
     "id": "O2b",
