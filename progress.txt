@@ -38,3 +38,4 @@ init.sh --full (HTTP 200).
 O0 check: `./init.sh --full` -> missing=0 gate=pass (Ask Queue writable, uv sync, pytest 1 passed,
 vault notes readable, cap file ok, ntfy push ok). O0 passes.
 Next: O1a, O1b, O1c and O2a are all unblocked (depend only on O0).
+2026-12-11 13:02 first commit 26f585d (O0 passes). run.sh not started; Bobby starts it in tmux.
