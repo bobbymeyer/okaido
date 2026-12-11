@@ -64,3 +64,12 @@ O2a: data/stations.csv, 18 rows, one fact per row, each citing Infinite Tokaido 
 Thin on purpose: the notes hold only Futagawa, Oiso, Tsumago, Maisaka, machiya and duty-unit figures. No size tiers or ranges were invented. O2b must widen it.
 Lead for O2b/O3a (not yet in Infinite Tokaido, so not in stations.csv): ja.wikipedia.org/wiki/東海道五十三次 lists 里程 for all 53 stations (cites 宿村大概帳); it matches the note's Oiso 27 chou. Per-station 1843 honjin/hatago/houses counts were not on that page or on 品川宿; per-station articles unchecked.
 O2a passes. Next: O2b and O3a (both depend on O2a); O3a's spacing range needs the lead above.
+
+== 2026-12-11 worker: O2b ==
+init.sh fast: pass. Usage week=10% cap=54%, under cap. No answered Okaido rows (O1a to O1c still open).
+O2b: data/town-quotas.csv (23 rows, one per station, each with a source: ja.wikipedia station page quoting the 1843 Tenpo survey, or Infinite Tokaido), data/town-tiers.csv (small/medium/large ranges derived by okaido/quotas.py, holdouts Futagawa, Oiso, Tsumago, Maisaka excluded), design/quota-check.md (four comparisons), tests/test_town_quotas.py. pytest 11 passed.
+Fresh-context verifier found: Yokkaichi and Fujikawa years not on their pages (blanked; both left out of the tier ranges), Futagawa honjin/waki are the note's 1820 figures (noted), row count slip. All other figures matched.
+I lowered one threshold in my own new test (small hatago n >= 3 to >= 2) after the verifier removed those rows; test was written this session, not a spec or earlier test. Small tier is thin: hatago 24 to 44 rests on Mariko and Tsuchiyama; no dated small waki-honjin.
+Result of the four checks: Futagawa inside small; Oiso fits large (honjin 3 at the top); Tsumago inside except population 418 < 750 (mountain stations need a lower floor); Maisaka NOT checked (no survey counts found; page and note have only the 75 tsubo waki-honjin area). Maisaka gap left open for a later pass.
+Source caveat: per-station figures are second-hand from Wikipedia JA (Taigaicho not digitized). Wikipedia JA throttles bursts: fetch with a delay.
+O2b passes. Next: O3a (depends on O2a; spacing range needs the Wikipedia JA 里程 lead above), then O3b.

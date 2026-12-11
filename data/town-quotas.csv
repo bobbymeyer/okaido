@@ -1,0 +1,24 @@
+id,place,station_no,road,year,population,houses,honjin,waki_honjin,hatago_min,hatago_max,toiyaba,source,note
+kawasaki,Kawasaki,2,Tokaido,,,,,,72,72,,https://ja.wikipedia.org/wiki/川崎宿,"Year not given on the page. 33 meshimori hatago + 39 plain hatago. Three honjin named, one closed by late Edo; honjin count left blank"
+kanagawa,Kanagawa,3,Tokaido,1843,5793,1341,2,,58,58,,https://ja.wikipedia.org/wiki/神奈川宿,東海道宿村大概帳 1843 as cited on the page
+hodogaya,Hodogaya,4,Tokaido,1843,2928,558,1,3,67,67,,https://ja.wikipedia.org/wiki/保土ヶ谷宿,東海道宿村大概帳 1843 as cited on the page
+oiso,Oiso,8,Tokaido,,,,3,,66,85,2,Infinite Tokaido#Reference stations,Outlier. Year not given in the note; the Wikipedia JA page for Oiso has no figures
+mishima,Mishima,11,Tokaido,1843,,,2,3,74,74,,https://ja.wikipedia.org/wiki/三島宿,東海道宿村大概帳 1843 as cited on the page
+numazu,Numazu,12,Tokaido,1843,,1234,3,1,55,55,,https://ja.wikipedia.org/wiki/沼津宿,東海道宿村大概帳 1843 as cited on the page
+hara,Hara,13,Tokaido,1841,1777,387,1,,,,,https://ja.wikipedia.org/wiki/原宿_(東海道),Survey year 1841 (Tenpo 12). Waki-honjin burned in 1838 (Tenpo 9); count left blank
+mariko,Mariko,20,Tokaido,1843,,211,,,24,24,,https://ja.wikipedia.org/wiki/鞠子宿,Page calls it the smallest station on the Tokaido
+nissaka,Nissaka,25,Tokaido,1843,750,168,,,,,,https://ja.wikipedia.org/wiki/日坂宿,"Page: Tenpo 14 houses 168, people 750. One honjin site and waki-honjin in Hon-machi"
+hamamatsu,Hamamatsu,29,Tokaido,,,,6,,94,94,,https://ja.wikipedia.org/wiki/浜松宿,"Tenpo era (1830-44), exact year not given; page calls it the largest station in Totomi and Suruga"
+shirasuka,Shirasuka,32,Tokaido,,,,,,27,27,,https://ja.wikipedia.org/wiki/白須賀宿,Tenpo era; page calls it mid-sized
+futagawa,Futagawa,33,Tokaido,1843,1468,328,1,1,,,,Infinite Tokaido#Reference stations,"Taigaicho survey 1843, includes Oiwa village. Honjin and waki-honjin 1 and 1 are the note's 1820 figures (the Wikipedia JA page agrees). 1843 hatago not given; the note's 1820 figure is 38 (Wikipedia JA says about 30)"
+yoshida,Yoshida,34,Tokaido,1802,,1000,2,1,65,65,,https://ja.wikipedia.org/wiki/吉田宿,"Year 1802 for the facilities; houses are the page's approximate figure (about 1,000), population 5,000 to 7,000"
+fujikawa,Fujikawa,37,Tokaido,,1213,302,1,1,36,36,,https://ja.wikipedia.org/wiki/藤川宿,"Tenpo era (1830-44), exact year not on the page; population includes Ichiba village; hatago 36 (7 large, 16 medium, 13 small); kept out of the tier ranges"
+miya,Miya,41,Tokaido,1843,10342,2924,2,1,248,248,,https://ja.wikipedia.org/wiki/宮宿,"Largest station on the Tokaido, by the page"
+kuwana,Kuwana,42,Tokaido,,8848,2544,2,4,120,120,,https://ja.wikipedia.org/wiki/桑名宿,"Late-Edo survey, year not given; second in hatago after Miya"
+yokkaichi,Yokkaichi,43,Tokaido,,7114,1811,2,1,98,98,,https://ja.wikipedia.org/wiki/四日市宿,Survey year not stated on the page; kept out of the tier ranges
+tsuchiyama,Tsuchiyama,49,Tokaido,1843,1505,351,2,,44,44,,https://ja.wikipedia.org/wiki/土山宿,東海道宿村大概帳 1843 as cited on the page
+minakuchi,Minakuchi,50,Tokaido,1843,2692,692,1,1,41,41,,https://ja.wikipedia.org/wiki/水口宿,東海道宿村大概帳 1843 as cited on the page
+ishibe,Ishibe,51,Tokaido,1843,,458,2,,32,32,,https://ja.wikipedia.org/wiki/石部宿,"Page: 458 houses including 32 hatago, 1843"
+kusatsu,Kusatsu,52,Tokaido,1843,2351,586,2,2,72,72,,https://ja.wikipedia.org/wiki/草津宿,東海道宿村大概帳 1843 as cited on the page
+sakashita,Sakashita,48,Tokaido,,500,150,3,1,51,51,,https://ja.wikipedia.org/wiki/坂下宿,"Mid-Edo figures, about 150 houses and 500 people; hatago count includes the honjin"
+tsumago,Tsumago,42,Nakasendo,1843,418,,1,1,31,31,,https://ja.wikipedia.org/wiki/妻籠宿,"Nakasendo Taigaicho. The page gives houses as 31, equal to the hatago count; that looks like a transcription slip, so houses are left blank"
