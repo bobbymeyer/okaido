@@ -107,3 +107,9 @@ Ask Queue "Pick an engine for O5" answered Phaser (Bobby, 2026-12-12). Written i
 O5: okaido/slice_export.py (slice_data(seed): one stretch + one small town as JSON, same seed same output; 4 tests first; pytest 50 passed), slice/ (Vite + TypeScript + Phaser 3): src/logic.ts draw meter, strike, eat (5 node tests pass), src/main.ts road scene -> town scene with placeholder rectangles, hatago door to eat. `npm run build` passes.
 NOT verified: nobody has played it in a browser (no headless run here). So O5 stays passes:false; checkpoint row asks Bobby to play it (`cd slice && npm run dev`).
 Placeholders: pixel scales, enemy counts, meal (tea and mochi; no sourced meibutsu list), meter timing, all damage numbers.
+
+== 2026-12-13 worker: publish slice (Bobby's answer) ==
+init.sh fast: pass (50 tests). Usage under cap. No Okaido work orders.
+Ask Queue row "play the O5 slice" answered by Bobby (via Duet): make repo public, turn on GitHub Pages, give the link, no blog or posts. This overrides the standing "no GitHub repo/publishing" rule for this one step. Checked tracked files for secrets first (none).
+Created public github.com/bobbymeyer/okaido, pushed main. Pages served from branch gh-pages (built with `cd slice && npx vite build --base=./`, pushed dist + .nojekyll; no Actions workflow, token lacks workflow scope). Live: https://bobbymeyer.github.io/okaido/ (200, slice.json 200).
+To redeploy: rebuild with --base=./ and force-push dist to gh-pages. O5 still passes:false: nobody has played it. New ask row asks Bobby to play at the link.
