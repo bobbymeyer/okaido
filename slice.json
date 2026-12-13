@@ -1,0 +1,254 @@
+{
+ "meal": {
+  "gain": 1,
+  "name": "tea and mochi",
+  "price_mon": 24,
+  "stat": "stamina"
+ },
+ "seed": "okaido",
+ "stretch": {
+  "enemies": [
+   {
+    "tier": "yakuza",
+    "x": 400
+   },
+   {
+    "tier": "country_bandit",
+    "x": 550
+   },
+   {
+    "tier": "yakuza",
+    "x": 700
+   },
+   {
+    "tier": "country_bandit",
+    "x": 850
+   }
+  ],
+  "length_px": 1200,
+  "max_at_once": 3,
+  "stretch": "flat",
+  "width_m": [
+   9,
+   9
+  ]
+ },
+ "town": {
+  "cranks": [
+   {
+    "end": "start",
+    "jog": "left",
+    "kind": "masugata"
+   },
+   {
+    "end": "end",
+    "jog": "left",
+    "kind": "masugata"
+   }
+  ],
+  "doors": [
+   {
+    "kind": "hatago",
+    "side": "north",
+    "x": 198
+   },
+   {
+    "kind": "hatago",
+    "side": "north",
+    "x": 348
+   },
+   {
+    "kind": "hatago",
+    "side": "south",
+    "x": 786
+   },
+   {
+    "kind": "hatago",
+    "side": "south",
+    "x": 936
+   },
+   {
+    "kind": "hatago",
+    "side": "north",
+    "x": 1872
+   },
+   {
+    "kind": "hatago",
+    "side": "north",
+    "x": 2100
+   },
+   {
+    "kind": "hatago",
+    "side": "north",
+    "x": 3810
+   },
+   {
+    "kind": "hatago",
+    "side": "south",
+    "x": 3864
+   },
+   {
+    "kind": "hatago",
+    "side": "south",
+    "x": 4404
+   },
+   {
+    "kind": "hatago",
+    "side": "south",
+    "x": 4794
+   },
+   {
+    "kind": "hatago",
+    "side": "south",
+    "x": 4872
+   },
+   {
+    "kind": "hatago",
+    "side": "north",
+    "x": 4974
+   },
+   {
+    "kind": "hatago",
+    "side": "south",
+    "x": 5016
+   },
+   {
+    "kind": "hatago",
+    "side": "south",
+    "x": 5334
+   },
+   {
+    "kind": "hatago",
+    "side": "north",
+    "x": 5370
+   },
+   {
+    "kind": "hatago",
+    "side": "south",
+    "x": 5628
+   },
+   {
+    "kind": "hatago",
+    "side": "north",
+    "x": 5754
+   },
+   {
+    "kind": "hatago",
+    "side": "south",
+    "x": 5934
+   },
+   {
+    "kind": "hatago",
+    "side": "south",
+    "x": 6180
+   },
+   {
+    "kind": "hatago",
+    "side": "north",
+    "x": 6300
+   },
+   {
+    "kind": "hatago",
+    "side": "north",
+    "x": 6600
+   },
+   {
+    "kind": "hatago",
+    "side": "south",
+    "x": 6714
+   },
+   {
+    "kind": "hatago",
+    "side": "north",
+    "x": 6912
+   },
+   {
+    "kind": "hatago",
+    "side": "south",
+    "x": 7476
+   },
+   {
+    "kind": "toiyaba",
+    "side": "north",
+    "x": 7842
+   },
+   {
+    "kind": "toiyaba",
+    "side": "south",
+    "x": 7854
+   },
+   {
+    "kind": "hatago",
+    "side": "north",
+    "x": 7992
+   },
+   {
+    "kind": "hatago",
+    "side": "north",
+    "x": 8538
+   },
+   {
+    "kind": "waki_honjin",
+    "side": "north",
+    "x": 8826
+   },
+   {
+    "kind": "honjin",
+    "side": "north",
+    "x": 9060
+   },
+   {
+    "kind": "hatago",
+    "side": "south",
+    "x": 9774
+   },
+   {
+    "kind": "hatago",
+    "side": "north",
+    "x": 9864
+   },
+   {
+    "kind": "hatago",
+    "side": "south",
+    "x": 10092
+   },
+   {
+    "kind": "hatago",
+    "side": "south",
+    "x": 10170
+   },
+   {
+    "kind": "hatago",
+    "side": "north",
+    "x": 10188
+   },
+   {
+    "kind": "hatago",
+    "side": "north",
+    "x": 10578
+   },
+   {
+    "kind": "hatago",
+    "side": "north",
+    "x": 10740
+   },
+   {
+    "kind": "hatago",
+    "side": "north",
+    "x": 11544
+   },
+   {
+    "kind": "hatago",
+    "side": "north",
+    "x": 11622
+   },
+   {
+    "kind": "hatago",
+    "side": "south",
+    "x": 11682
+   }
+  ],
+  "length_px": 12228,
+  "tier": "small"
+ }
+}
