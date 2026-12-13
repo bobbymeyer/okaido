@@ -100,3 +100,10 @@ O3c passes. Remaining: O4 (waits on Printjack P5 and Bobby) and O5 (waits on Bob
 init.sh fast: pass (46 tests). Usage under cap. No Okaido work orders.
 O3c checkpoint answered "Looks solid" (Bobby, 2026-12-12): row moved to Done, no revisions asked. Placeholders listed in the O3a/O3b notes stay open.
 Nothing actionable: wrote WAITING (O4 waits on Printjack P5 and Bobby; O5 waits on an engine pick).
+
+== 2026-12-12 worker: engine answer, O5 first build ==
+init.sh fast: pass. Usage under cap. No Okaido work orders.
+Ask Queue "Pick an engine for O5" answered Phaser (Bobby, 2026-12-12). Written into the spec under "Working design" (Decided untouched); row moved to Done. Phaser means a browser build.
+O5: okaido/slice_export.py (slice_data(seed): one stretch + one small town as JSON, same seed same output; 4 tests first; pytest 50 passed), slice/ (Vite + TypeScript + Phaser 3): src/logic.ts draw meter, strike, eat (5 node tests pass), src/main.ts road scene -> town scene with placeholder rectangles, hatago door to eat. `npm run build` passes.
+NOT verified: nobody has played it in a browser (no headless run here). So O5 stays passes:false; checkpoint row asks Bobby to play it (`cd slice && npm run dev`).
+Placeholders: pixel scales, enemy counts, meal (tea and mochi; no sourced meibutsu list), meter timing, all damage numbers.

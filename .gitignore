@@ -9,3 +9,5 @@ __pycache__/
 /WAITING
 /AGENT_STOP
 /QUEUE-LOCAL.md
+/slice/node_modules/
+/slice/dist/
